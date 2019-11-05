@@ -1,7 +1,7 @@
 # Tropos
-name: text\n
-content: text\n
-laconic: text\n
-url: text\n
-related_tropos: [text]\n
-media: [{media_type: text}, {media_urls: [text]}]\n
+## name: text
+## content: text
+## laconic: text
+## url: text
+## related_tropos: [text]
+## media: [{media_type: text}, {media_urls: [text]}]
